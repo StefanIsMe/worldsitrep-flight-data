@@ -1,0 +1,57 @@
+name: Collector heartbeat
+
+# Why this exists: GitHub runs this repo's 30-minute schedule only every 4-7
+# hours (measured Dec 2026), so the military snapshot ages most of the day.
+# Same proven pattern as worldsitre-cache: this job keeps its own clock, and
+# every 30 minutes it dispatches the collector (which collects inline); near
+# the 6-hour job limit it dispatches itself. GITHUB_TOKEN may trigger
+# workflow_dispatch in the same repo, so no extra token or secret is needed.
+#
+# The cron line only restarts the chain if it ever breaks. Concurrency keeps
+# a single chain: a run started while one is going waits.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */3 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: flight-heartbeat
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Dispatch the collector every 30 minutes
+        shell: bash
+        run: |
+          start=$(date +%s)
+          fails=0
+          # 5h30m of beats, leaving room inside the 350-minute job limit.
+          while [ $(( $(date +%s) - start )) -lt 19800 ]; do
+            if gh workflow run collect-military-flights.yml --ref main; then
+              echo "$(date -u +%H:%MZ) collector dispatched"
+              fails=0
+            else
+              fails=$((fails + 1))
+              echo "::warning::collector dispatch failed ($fails in a row)"
+              if [ "$fails" -ge 3 ]; then
+                echo "::error title=Heartbeat broken::could not dispatch the collector 3 times in a row"
+                exit 1
+              fi
+            fi
+            sleep 1800
+          done
+      - name: Hand over to the next heartbeat
+        if: always()
+        shell: bash
+        run: gh workflow run heartbeat.yml --ref main
