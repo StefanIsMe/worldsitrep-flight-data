@@ -113,7 +113,22 @@ export async function loadEnrichment({ hexes, cachePath, timeoutMs, now = Date.n
 export async function collect({ inputPath, output = DEFAULT_OUTPUT, collectedAt, timeoutMs = DEFAULT_TIMEOUT_MS } = {}) {
   const collectionTime = collectedAt || new Date().toISOString();
   const sourceUrl = process.env.ADSB_MILITARY_URL || ADSB_MIL_URL;
-  const payload = inputPath ? await readJsonInput(resolve(inputPath)) : await fetchJson(sourceUrl, parseTimeout(timeoutMs), { sourceLabel: "adsb.lol" });
+  let payload;
+  if (inputPath) {
+    payload = await readJsonInput(resolve(inputPath));
+  } else {
+    try {
+      payload = await fetchJson(sourceUrl, parseTimeout(timeoutMs), { sourceLabel: "adsb.lol" });
+    } catch (error) {
+      // Upstream flakiness (429/403/5xx/timeout) must not red the run: keep
+      // serving the previous snapshot and exit clean. Only a first run with
+      // nothing to serve still fails honestly.
+      const latest = resolve(output, "latest.json");
+      const previous = await existingFeed(latest);
+      if (!previous) throw error;
+      return { latest, archive: null, feed: previous, changed: false, retained: true, retainReason: error.message };
+    }
+  }
   const latest = resolve(output, "latest.json");
   const previous = await existingFeed(latest);
   const cachePath = resolve(output, "enrichment-cache.json");
@@ -145,7 +160,8 @@ async function existingFeed(path) {
 if (process.argv[1] && resolve(process.argv[1]).toLowerCase() === fileURLToPath(import.meta.url).toLowerCase()) {
   try {
     const result = await collect({ inputPath: option("input"), output: option("output", DEFAULT_OUTPUT), collectedAt: option("collected-at"), timeoutMs: option("timeout-ms", DEFAULT_TIMEOUT_MS) });
-    console.log(result.changed ? "Collected " + result.feed.count + " aircraft; wrote " + result.latest + " and " + result.archive : "No meaningful aircraft change; left latest/archive unchanged");
+    if (result.retained) console.log("Upstream unavailable (" + result.retainReason + "); retained previous latest.json with " + result.feed.count + " aircraft");
+    else console.log(result.changed ? "Collected " + result.feed.count + " aircraft; wrote " + result.latest + " and " + result.archive : "No meaningful aircraft change; left latest/archive unchanged");
   } catch (error) {
     console.error(error.message);
     process.exitCode = 1;

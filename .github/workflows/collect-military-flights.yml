@@ -24,7 +24,9 @@ jobs:
         with:
           node-version: 22.x
       - name: Run normalizer tests
-        run: node tests/military-flight-normalizer.test.mjs
+        run: |
+          node tests/military-flight-normalizer.test.mjs
+          node tests/collector-retain.test.mjs
       - name: Collect current snapshot
         run: node scripts/collect-military-flights.mjs
       - name: Commit meaningful snapshot changes
