@@ -1,12 +1,50 @@
 {
   "schemaVersion": 2,
-  "collectedAt": "2026-12-31T23:55:54.654Z",
+  "collectedAt": "2027-01-01T00:26:04.422Z",
   "source": {
     "id": "adsb.lol",
     "url": "https://api.adsb.lol/v2/mil"
   },
-  "count": 18,
+  "count": 21,
   "aircraft": [
+    {
+      "id": "000001",
+      "hex": "000001",
+      "callsign": "STAR02",
+      "registration": null,
+      "type": "mlat",
+      "description": null,
+      "registeredOwner": null,
+      "registeredOwnerConfidence": "unknown",
+      "country": null,
+      "countryConfidence": "unknown",
+      "countrySource": null,
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 24.86557,
+      "lng": 55.32335,
+      "observedAt": "2027-01-01T00:26:03.379Z",
+      "ageSeconds": 1,
+      "telemetry": {
+        "altitudeFeet": 15000,
+        "groundSpeedKnots": 277,
+        "headingDegrees": 283,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": "0636"
+      },
+      "trackPoints": [
+        {
+          "lat": 24.86557,
+          "lng": 55.32335,
+          "observedAt": "2027-01-01T00:26:03.379Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
     {
       "id": "06a014",
       "hex": "06a014",
@@ -25,15 +63,15 @@
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 49.86983,
-      "lng": 6.84051,
-      "observedAt": "2026-12-31T23:55:54.247Z",
-      "ageSeconds": 0.4,
+      "lat": 47.9621,
+      "lng": 12.26308,
+      "observedAt": "2027-01-01T00:26:04.254Z",
+      "ageSeconds": 0.2,
       "telemetry": {
         "altitudeFeet": 34975,
-        "groundSpeedKnots": 491.5,
-        "headingDegrees": 115.9,
-        "verticalRateFeetPerMinute": 0,
+        "groundSpeedKnots": 466.4,
+        "headingDegrees": 120,
+        "verticalRateFeetPerMinute": 128,
         "squawk": "1155"
       },
       "trackPoints": [
@@ -46,6 +84,11 @@
           "lat": 49.86983,
           "lng": 6.84051,
           "observedAt": "2026-12-31T23:55:54.247Z"
+        },
+        {
+          "lat": 47.9621,
+          "lng": 12.26308,
+          "observedAt": "2027-01-01T00:26:04.254Z"
         }
       ],
       "source": {
@@ -54,44 +97,39 @@
       }
     },
     {
-      "id": "320011",
-      "hex": "320011",
-      "callsign": "POLI112",
-      "registration": "MM81819",
-      "type": "A139",
+      "id": "478124",
+      "hex": "478124",
+      "callsign": null,
+      "registration": "0264",
+      "type": "EH10",
       "description": null,
-      "registeredOwner": "Italian State Police",
+      "registeredOwner": "Royal Norwegian Air Force",
       "registeredOwnerConfidence": "reported",
-      "country": "Italy",
+      "country": "Norway",
       "countryConfidence": "reported",
       "countrySource": {
         "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/320011"
+        "url": "https://api.adsbdb.com/v0/aircraft/478124"
       },
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 38.12398,
-      "lng": 13.35003,
-      "observedAt": "2026-12-31T23:55:53.434Z",
-      "ageSeconds": 1.2,
+      "lat": 59.91753,
+      "lng": 10.72588,
+      "observedAt": "2027-01-01T00:26:04.342Z",
+      "ageSeconds": 0.1,
       "telemetry": {
-        "altitudeFeet": 1400,
-        "groundSpeedKnots": 42,
-        "headingDegrees": 181.4,
-        "verticalRateFeetPerMinute": 0,
-        "squawk": "6213"
+        "altitudeFeet": 1675,
+        "groundSpeedKnots": 95.8,
+        "headingDegrees": 204.7,
+        "verticalRateFeetPerMinute": 584,
+        "squawk": "2476"
       },
       "trackPoints": [
         {
-          "lat": 38.12135,
-          "lng": 13.34863,
-          "observedAt": "2026-12-31T23:25:41.463Z"
-        },
-        {
-          "lat": 38.12398,
-          "lng": 13.35003,
-          "observedAt": "2026-12-31T23:55:53.434Z"
+          "lat": 59.91753,
+          "lng": 10.72588,
+          "observedAt": "2027-01-01T00:26:04.342Z"
         }
       ],
       "source": {
@@ -100,103 +138,11 @@
       }
     },
     {
-      "id": "3b7b8a",
-      "hex": "3b7b8a",
-      "callsign": "DRAGO06",
-      "registration": "F-ZBCJ",
-      "type": "F406",
-      "description": null,
-      "registeredOwner": "French Customs",
-      "registeredOwnerConfidence": "reported",
-      "country": "France",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/3B7B8A"
-      },
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 43.4799,
-      "lng": 6.5842,
-      "observedAt": "2026-12-31T23:55:54.489Z",
-      "ageSeconds": 0.2,
-      "telemetry": {
-        "altitudeFeet": 3050,
-        "groundSpeedKnots": 84.7,
-        "headingDegrees": 258.4,
-        "verticalRateFeetPerMinute": 128,
-        "squawk": "7014"
-      },
-      "trackPoints": [
-        {
-          "lat": 43.4799,
-          "lng": 6.5842,
-          "observedAt": "2026-12-31T23:55:54.489Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "706049",
-      "hex": "706049",
-      "callsign": "KUG003",
-      "registration": "9K-GBA",
-      "type": "A345",
-      "description": null,
-      "registeredOwner": "Government of Kuwait",
-      "registeredOwnerConfidence": "reported",
-      "country": "Kuwait",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/706049"
-      },
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 40.65207,
-      "lng": -73.81768,
-      "observedAt": "2026-12-31T23:55:10.552Z",
-      "ageSeconds": 44.1,
-      "telemetry": {
-        "altitudeFeet": null,
-        "groundSpeedKnots": 5.8,
-        "headingDegrees": null,
-        "verticalRateFeetPerMinute": null,
-        "squawk": null
-      },
-      "trackPoints": [
-        {
-          "lat": 42.35584,
-          "lng": -70.9932,
-          "observedAt": "2026-12-31T22:54:55.002Z"
-        },
-        {
-          "lat": 40.87102,
-          "lng": -72.85541,
-          "observedAt": "2026-12-31T23:25:41.581Z"
-        },
-        {
-          "lat": 40.65207,
-          "lng": -73.81768,
-          "observedAt": "2026-12-31T23:55:10.552Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "87c842",
-      "hex": "87c842",
-      "callsign": "0N5519",
-      "registration": "5519",
-      "type": "P1",
+      "id": "498457",
+      "hex": "498457",
+      "callsign": "KR07",
+      "registration": "0714",
+      "type": "W3",
       "description": null,
       "registeredOwner": null,
       "registeredOwnerConfidence": "unknown",
@@ -206,32 +152,22 @@
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 35.77381,
-      "lng": 134.81928,
-      "observedAt": "2026-12-31T23:55:08.057Z",
-      "ageSeconds": 46.6,
+      "lat": 49.7523,
+      "lng": 13.38832,
+      "observedAt": "2027-01-01T00:25:46.325Z",
+      "ageSeconds": 18.1,
       "telemetry": {
-        "altitudeFeet": 24025,
-        "groundSpeedKnots": 252,
-        "headingDegrees": 289,
-        "verticalRateFeetPerMinute": 78,
-        "squawk": "2201"
+        "altitudeFeet": 1850,
+        "groundSpeedKnots": 97,
+        "headingDegrees": 25,
+        "verticalRateFeetPerMinute": -789,
+        "squawk": "0045"
       },
       "trackPoints": [
         {
-          "lat": 35.65728,
-          "lng": 139.41299,
-          "observedAt": "2026-12-31T22:55:39.869Z"
-        },
-        {
-          "lat": 35.46153,
-          "lng": 137.20595,
-          "observedAt": "2026-12-31T23:25:41.304Z"
-        },
-        {
-          "lat": 35.77381,
-          "lng": 134.81928,
-          "observedAt": "2026-12-31T23:55:08.057Z"
+          "lat": 49.7523,
+          "lng": 13.38832,
+          "observedAt": "2027-01-01T00:25:46.325Z"
         }
       ],
       "source": {
@@ -240,126 +176,112 @@
       }
     },
     {
-      "id": "a43bea",
-      "hex": "a43bea",
-      "callsign": "N372HB",
-      "registration": "N372HB",
-      "type": "C172",
+      "id": "75050a",
+      "hex": "75050a",
+      "callsign": "SAM700",
+      "registration": "M503-2",
+      "type": "A139",
       "description": null,
-      "registeredOwner": "HOMEWARD BOUND ENTERPRISES LLC",
-      "registeredOwnerConfidence": "reported",
-      "country": "United States",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/A43BEA"
-      },
+      "registeredOwner": null,
+      "registeredOwnerConfidence": "unknown",
+      "country": null,
+      "countryConfidence": "unknown",
+      "countrySource": null,
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 38.80197,
-      "lng": -104.73278,
-      "observedAt": "2026-12-31T23:55:54.610Z",
-      "ageSeconds": 0,
+      "lat": 6.05268,
+      "lng": 116.04802,
+      "observedAt": "2027-01-01T00:25:05.324Z",
+      "ageSeconds": 59.1,
       "telemetry": {
-        "altitudeFeet": 7200,
-        "groundSpeedKnots": 104.2,
-        "headingDegrees": 183.3,
-        "verticalRateFeetPerMinute": 0,
-        "squawk": "4601"
-      },
-      "trackPoints": [
-        {
-          "lat": 38.84738,
-          "lng": -104.72534,
-          "observedAt": "2026-12-31T23:25:41.468Z"
-        },
-        {
-          "lat": 38.80197,
-          "lng": -104.73278,
-          "observedAt": "2026-12-31T23:55:54.610Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "abcac9",
-      "hex": "abcac9",
-      "callsign": "JANET26",
-      "registration": "N859WP",
-      "type": "B736",
-      "description": null,
-      "registeredOwner": "URS Federal Services",
-      "registeredOwnerConfidence": "reported",
-      "country": "United States",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/ABCAC9"
-      },
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 36.1291,
-      "lng": -114.99939,
-      "observedAt": "2026-12-31T23:55:54.339Z",
-      "ageSeconds": 0.3,
-      "telemetry": {
-        "altitudeFeet": 5825,
-        "groundSpeedKnots": 164.5,
-        "headingDegrees": 277.7,
-        "verticalRateFeetPerMinute": -1216,
-        "squawk": "4716"
-      },
-      "trackPoints": [
-        {
-          "lat": 36.1291,
-          "lng": -114.99939,
-          "observedAt": "2026-12-31T23:55:54.339Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "adb8c0",
-      "hex": "adb8c0",
-      "callsign": "N98306",
-      "registration": "N98306",
-      "type": "C172",
-      "description": null,
-      "registeredOwner": "UNITED STATES AIR FORCE OWNER",
-      "registeredOwnerConfidence": "reported",
-      "country": "United States",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/ADB8C0"
-      },
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 39.18984,
-      "lng": -103.90851,
-      "observedAt": "2026-12-31T23:55:54.361Z",
-      "ageSeconds": 0.3,
-      "telemetry": {
-        "altitudeFeet": 9650,
-        "groundSpeedKnots": 126.6,
-        "headingDegrees": 58.6,
+        "altitudeFeet": 375,
+        "groundSpeedKnots": null,
+        "headingDegrees": null,
         "verticalRateFeetPerMinute": null,
-        "squawk": "5150"
+        "squawk": "0552"
       },
       "trackPoints": [
         {
-          "lat": 39.18984,
-          "lng": -103.90851,
-          "observedAt": "2026-12-31T23:55:54.361Z"
+          "lat": 6.05268,
+          "lng": 116.04802,
+          "observedAt": "2027-01-01T00:25:05.324Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "8a0a00",
+      "hex": "8a0a00",
+      "callsign": "IDAF04",
+      "registration": "A-7309",
+      "type": "B738",
+      "description": null,
+      "registeredOwner": null,
+      "registeredOwnerConfidence": "unknown",
+      "country": null,
+      "countryConfidence": "unknown",
+      "countrySource": null,
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": -6.58845,
+      "lng": 107.62887,
+      "observedAt": "2027-01-01T00:26:04.012Z",
+      "ageSeconds": 0.4,
+      "telemetry": {
+        "altitudeFeet": 24925,
+        "groundSpeedKnots": 378.9,
+        "headingDegrees": 98.2,
+        "verticalRateFeetPerMinute": 640,
+        "squawk": "2415"
+      },
+      "trackPoints": [
+        {
+          "lat": -6.58845,
+          "lng": 107.62887,
+          "observedAt": "2027-01-01T00:26:04.012Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "adfb92",
+      "hex": "adfb92",
+      "callsign": "PHXT01",
+      "registration": "TWR",
+      "type": "TWR",
+      "description": null,
+      "registeredOwner": null,
+      "registeredOwnerConfidence": "unknown",
+      "country": null,
+      "countryConfidence": "unknown",
+      "countrySource": null,
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 33.51485,
+      "lng": -111.52029,
+      "observedAt": "2027-01-01T00:26:02.111Z",
+      "ageSeconds": 2.3,
+      "telemetry": {
+        "altitudeFeet": -1000,
+        "groundSpeedKnots": 0.7,
+        "headingDegrees": 0,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": null
+      },
+      "trackPoints": [
+        {
+          "lat": 33.51485,
+          "lng": -111.52029,
+          "observedAt": "2027-01-01T00:26:02.111Z"
         }
       ],
       "source": {
@@ -385,16 +307,16 @@
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 49.76281,
-      "lng": 14.26102,
-      "observedAt": "2026-12-31T23:55:51.955Z",
-      "ageSeconds": 2.7,
+      "lat": 49.65385,
+      "lng": 10.13037,
+      "observedAt": "2027-01-01T00:26:01.166Z",
+      "ageSeconds": 3.3,
       "telemetry": {
-        "altitudeFeet": 28000,
-        "groundSpeedKnots": 334,
-        "headingDegrees": 289.7,
-        "verticalRateFeetPerMinute": 32,
-        "squawk": "4420"
+        "altitudeFeet": 24000,
+        "groundSpeedKnots": 304,
+        "headingDegrees": 262.6,
+        "verticalRateFeetPerMinute": -256,
+        "squawk": "6474"
       },
       "trackPoints": [
         {
@@ -421,6 +343,134 @@
           "lat": 49.76281,
           "lng": 14.26102,
           "observedAt": "2026-12-31T23:55:51.955Z"
+        },
+        {
+          "lat": 49.65385,
+          "lng": 10.13037,
+          "observedAt": "2027-01-01T00:26:01.166Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae0479",
+      "hex": "ae0479",
+      "callsign": null,
+      "registration": "58-0061",
+      "type": "K35R",
+      "description": null,
+      "registeredOwner": "United States Air Force",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE0479"
+      },
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 51.22814,
+      "lng": -6.04348,
+      "observedAt": "2027-01-01T00:26:02.788Z",
+      "ageSeconds": 1.6,
+      "telemetry": {
+        "altitudeFeet": 33025,
+        "groundSpeedKnots": 554,
+        "headingDegrees": 82.4,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": "2216"
+      },
+      "trackPoints": [
+        {
+          "lat": 51.22814,
+          "lng": -6.04348,
+          "observedAt": "2027-01-01T00:26:02.788Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae068e",
+      "hex": "ae068e",
+      "callsign": null,
+      "registration": "62-3529",
+      "type": "K35R",
+      "description": null,
+      "registeredOwner": "United States Air Force",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE068E"
+      },
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 32.07788,
+      "lng": 34.67193,
+      "observedAt": "2027-01-01T00:25:30.737Z",
+      "ageSeconds": 33.7,
+      "telemetry": {
+        "altitudeFeet": 2225,
+        "groundSpeedKnots": 382,
+        "headingDegrees": 229,
+        "verticalRateFeetPerMinute": 128,
+        "squawk": "3604"
+      },
+      "trackPoints": [
+        {
+          "lat": 32.07788,
+          "lng": 34.67193,
+          "observedAt": "2027-01-01T00:25:30.737Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae080b",
+      "hex": "ae080b",
+      "callsign": "RCH704",
+      "registration": "99-0165",
+      "type": "C17",
+      "description": null,
+      "registeredOwner": "United States Air Force",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE080B"
+      },
+      "classification": "transport",
+      "classificationMethod": "model-designation-rule",
+      "classificationConfidence": "medium",
+      "lat": 37.46963,
+      "lng": -9.94503,
+      "observedAt": "2027-01-01T00:25:31.742Z",
+      "ageSeconds": 32.7,
+      "telemetry": {
+        "altitudeFeet": 32000,
+        "groundSpeedKnots": 430,
+        "headingDegrees": 279.1,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": "6031"
+      },
+      "trackPoints": [
+        {
+          "lat": 37.46963,
+          "lng": -9.94503,
+          "observedAt": "2027-01-01T00:25:31.742Z"
         }
       ],
       "source": {
@@ -446,15 +496,15 @@
       "classification": "transport",
       "classificationMethod": "model-designation-rule",
       "classificationConfidence": "medium",
-      "lat": 52.91342,
-      "lng": 2.59733,
-      "observedAt": "2026-12-31T23:55:54.544Z",
-      "ageSeconds": 0.1,
+      "lat": 54.52945,
+      "lng": -2.46578,
+      "observedAt": "2027-01-01T00:26:04.151Z",
+      "ageSeconds": 0.3,
       "telemetry": {
-        "altitudeFeet": 28000,
-        "groundSpeedKnots": 406.6,
-        "headingDegrees": 298,
-        "verticalRateFeetPerMinute": -64,
+        "altitudeFeet": 28025,
+        "groundSpeedKnots": 401.2,
+        "headingDegrees": 297.5,
+        "verticalRateFeetPerMinute": -160,
         "squawk": "2523"
       },
       "trackPoints": [
@@ -467,47 +517,11 @@
           "lat": 52.91342,
           "lng": 2.59733,
           "observedAt": "2026-12-31T23:55:54.544Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "ae29dc",
-      "hex": "ae29dc",
-      "callsign": "083172",
-      "registration": "08-3172",
-      "type": "C30J",
-      "description": null,
-      "registeredOwner": "United States Air Force",
-      "registeredOwnerConfidence": "reported",
-      "country": "United States",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/AE29DC"
-      },
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 30.90901,
-      "lng": -99.07893,
-      "observedAt": "2026-12-31T23:55:51.495Z",
-      "ageSeconds": 3.2,
-      "telemetry": {
-        "altitudeFeet": 13900,
-        "groundSpeedKnots": 326,
-        "headingDegrees": 336,
-        "verticalRateFeetPerMinute": 0,
-        "squawk": "5770"
-      },
-      "trackPoints": [
+        },
         {
-          "lat": 30.90901,
-          "lng": -99.07893,
-          "observedAt": "2026-12-31T23:55:51.495Z"
+          "lat": 54.52945,
+          "lng": -2.46578,
+          "observedAt": "2027-01-01T00:26:04.151Z"
         }
       ],
       "source": {
@@ -516,10 +530,10 @@
       }
     },
     {
-      "id": "ae2faf",
-      "hex": "ae2faf",
-      "callsign": "RCH4933",
-      "registration": "08-8203",
+      "id": "ae117e",
+      "hex": "ae117e",
+      "callsign": "RCH644",
+      "registration": "02-1112",
       "type": "C17",
       "description": null,
       "registeredOwner": "United States Air Force",
@@ -528,52 +542,232 @@
       "countryConfidence": "reported",
       "countrySource": {
         "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/AE2FAF"
+        "url": "https://api.adsbdb.com/v0/aircraft/AE117E"
       },
       "classification": "transport",
       "classificationMethod": "model-designation-rule",
       "classificationConfidence": "medium",
-      "lat": 39.19722,
-      "lng": 25.1922,
-      "observedAt": "2026-12-31T23:55:48.594Z",
-      "ageSeconds": 6.1,
+      "lat": 55.50372,
+      "lng": -10.00322,
+      "observedAt": "2027-01-01T00:26:04.095Z",
+      "ageSeconds": 0.3,
       "telemetry": {
         "altitudeFeet": 33000,
-        "groundSpeedKnots": 455.7,
-        "headingDegrees": 161.1,
-        "verticalRateFeetPerMinute": 32,
-        "squawk": "7403"
+        "groundSpeedKnots": 502.2,
+        "headingDegrees": 91.6,
+        "verticalRateFeetPerMinute": 64,
+        "squawk": "2002"
       },
       "trackPoints": [
         {
-          "lat": 49.73548,
-          "lng": 11.56415,
-          "observedAt": "2026-12-31T21:55:51.766Z"
-        },
+          "lat": 55.50372,
+          "lng": -10.00322,
+          "observedAt": "2027-01-01T00:26:04.095Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae1fef",
+      "hex": "ae1fef",
+      "callsign": "G72224",
+      "registration": "11-72224",
+      "type": "EC45",
+      "description": null,
+      "registeredOwner": "United States Army",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE1FEF"
+      },
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 32.03343,
+      "lng": -111.18422,
+      "observedAt": "2027-01-01T00:26:04.303Z",
+      "ageSeconds": 0.1,
+      "telemetry": {
+        "altitudeFeet": 4575,
+        "groundSpeedKnots": 109.8,
+        "headingDegrees": 246.9,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": "5054"
+      },
+      "trackPoints": [
         {
-          "lat": 48.87878,
-          "lng": 16.59485,
-          "observedAt": "2026-12-31T22:20:52.133Z"
-        },
+          "lat": 32.03343,
+          "lng": -111.18422,
+          "observedAt": "2027-01-01T00:26:04.303Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae202b",
+      "hex": "ae202b",
+      "callsign": "G72284",
+      "registration": "13-72284",
+      "type": "EC45",
+      "description": null,
+      "registeredOwner": "United States Army",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE202B"
+      },
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 31.82674,
+      "lng": -106.85179,
+      "observedAt": "2027-01-01T00:26:04.095Z",
+      "ageSeconds": 0.3,
+      "telemetry": {
+        "altitudeFeet": 8450,
+        "groundSpeedKnots": 97.3,
+        "headingDegrees": 274.1,
+        "verticalRateFeetPerMinute": -64,
+        "squawk": "1200"
+      },
+      "trackPoints": [
         {
-          "lat": 48.62645,
-          "lng": 17.51643,
-          "observedAt": "2026-12-31T22:25:43.450Z"
-        },
+          "lat": 31.82674,
+          "lng": -106.85179,
+          "observedAt": "2027-01-01T00:26:04.095Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae2f99",
+      "hex": "ae2f99",
+      "callsign": "RAIDR11",
+      "registration": "168067",
+      "type": "C30J",
+      "description": null,
+      "registeredOwner": "United States Marine Corps",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE2F99"
+      },
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 21.13614,
+      "lng": -157.62464,
+      "observedAt": "2027-01-01T00:26:04.120Z",
+      "ageSeconds": 0.3,
+      "telemetry": {
+        "altitudeFeet": 4800,
+        "groundSpeedKnots": 176.3,
+        "headingDegrees": 121.1,
+        "verticalRateFeetPerMinute": null,
+        "squawk": "2273"
+      },
+      "trackPoints": [
         {
-          "lat": 45.87003,
-          "lng": 21.29753,
-          "observedAt": "2026-12-31T22:55:41.656Z"
-        },
+          "lat": 21.13614,
+          "lng": -157.62464,
+          "observedAt": "2027-01-01T00:26:04.120Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae2fac",
+      "hex": "ae2fac",
+      "callsign": "RCH049",
+      "registration": "08-8200",
+      "type": "C17",
+      "description": null,
+      "registeredOwner": "United States Air Force",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE2FAC"
+      },
+      "classification": "transport",
+      "classificationMethod": "model-designation-rule",
+      "classificationConfidence": "medium",
+      "lat": 44.18428,
+      "lng": -67.90835,
+      "observedAt": "2027-01-01T00:25:54.200Z",
+      "ageSeconds": 10.2,
+      "telemetry": {
+        "altitudeFeet": 31025,
+        "groundSpeedKnots": 503,
+        "headingDegrees": 70,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": "3577"
+      },
+      "trackPoints": [
         {
-          "lat": 42.77792,
-          "lng": 23.94751,
-          "observedAt": "2026-12-31T23:25:41.520Z"
-        },
+          "lat": 44.18428,
+          "lng": -67.90835,
+          "observedAt": "2027-01-01T00:25:54.200Z"
+        }
+      ],
+      "source": {
+        "id": "adsb.lol",
+        "url": "https://api.adsb.lol/v2/mil"
+      }
+    },
+    {
+      "id": "ae4bee",
+      "hex": "ae4bee",
+      "callsign": "C2314",
+      "registration": "2314",
+      "type": "CN35",
+      "description": null,
+      "registeredOwner": "United States Coast Guard",
+      "registeredOwnerConfidence": "reported",
+      "country": "United States",
+      "countryConfidence": "reported",
+      "countrySource": {
+        "id": "adsbdb",
+        "url": "https://api.adsbdb.com/v0/aircraft/AE4BEE"
+      },
+      "classification": "unknown",
+      "classificationMethod": "insufficient-evidence",
+      "classificationConfidence": "unknown",
+      "lat": 27.78694,
+      "lng": -97.23349,
+      "observedAt": "2027-01-01T00:26:03.624Z",
+      "ageSeconds": 0.8,
+      "telemetry": {
+        "altitudeFeet": 2400,
+        "groundSpeedKnots": 193.9,
+        "headingDegrees": 293.4,
+        "verticalRateFeetPerMinute": 0,
+        "squawk": "1277"
+      },
+      "trackPoints": [
         {
-          "lat": 39.19722,
-          "lng": 25.1922,
-          "observedAt": "2026-12-31T23:55:48.594Z"
+          "lat": 27.78694,
+          "lng": -97.23349,
+          "observedAt": "2027-01-01T00:26:03.624Z"
         }
       ],
       "source": {
@@ -599,15 +793,15 @@
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 37.06049,
-      "lng": -85.60302,
-      "observedAt": "2026-12-31T23:55:52.751Z",
-      "ageSeconds": 1.9,
+      "lat": 36.42461,
+      "lng": -87.69971,
+      "observedAt": "2027-01-01T00:25:58.912Z",
+      "ageSeconds": 5.5,
       "telemetry": {
-        "altitudeFeet": 23975,
-        "groundSpeedKnots": 207,
-        "headingDegrees": 250,
-        "verticalRateFeetPerMinute": -148,
+        "altitudeFeet": 24000,
+        "groundSpeedKnots": 219,
+        "headingDegrees": 249,
+        "verticalRateFeetPerMinute": 0,
         "squawk": "7005"
       },
       "trackPoints": [
@@ -640,100 +834,11 @@
           "lat": 37.06049,
           "lng": -85.60302,
           "observedAt": "2026-12-31T23:55:52.751Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "ae574e",
-      "hex": "ae574e",
-      "callsign": "SHELL73",
-      "registration": "19-46008",
-      "type": "B762",
-      "description": null,
-      "registeredOwner": null,
-      "registeredOwnerConfidence": "unknown",
-      "country": null,
-      "countryConfidence": "unknown",
-      "countrySource": null,
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 26.45839,
-      "lng": -78.62538,
-      "observedAt": "2026-12-31T23:55:52.325Z",
-      "ageSeconds": 2.3,
-      "telemetry": {
-        "altitudeFeet": 24000,
-        "groundSpeedKnots": 488,
-        "headingDegrees": 146,
-        "verticalRateFeetPerMinute": -73,
-        "squawk": "0711"
-      },
-      "trackPoints": [
-        {
-          "lat": 29.69682,
-          "lng": -80.93457,
-          "observedAt": "2026-12-31T23:25:40.153Z"
         },
         {
-          "lat": 26.45839,
-          "lng": -78.62538,
-          "observedAt": "2026-12-31T23:55:52.325Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "ae57d1",
-      "hex": "ae57d1",
-      "callsign": "C2007",
-      "registration": "2007",
-      "type": "C30J",
-      "description": null,
-      "registeredOwner": "United States Coast Guard",
-      "registeredOwnerConfidence": "reported",
-      "country": "United States",
-      "countryConfidence": "reported",
-      "countrySource": {
-        "id": "adsbdb",
-        "url": "https://api.adsbdb.com/v0/aircraft/AE57D1"
-      },
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 57.75187,
-      "lng": -152.50122,
-      "observedAt": "2026-12-31T23:55:47.734Z",
-      "ageSeconds": 6.9,
-      "telemetry": {
-        "altitudeFeet": null,
-        "groundSpeedKnots": 3.8,
-        "headingDegrees": 272.8,
-        "verticalRateFeetPerMinute": null,
-        "squawk": "1200"
-      },
-      "trackPoints": [
-        {
-          "lat": 57.63377,
-          "lng": -151.75238,
-          "observedAt": "2026-12-31T22:55:40.877Z"
-        },
-        {
-          "lat": 57.66367,
-          "lng": -151.57751,
-          "observedAt": "2026-12-31T23:25:05.249Z"
-        },
-        {
-          "lat": 57.75187,
-          "lng": -152.50122,
-          "observedAt": "2026-12-31T23:55:47.734Z"
+          "lat": 36.42461,
+          "lng": -87.69971,
+          "observedAt": "2027-01-01T00:25:58.912Z"
         }
       ],
       "source": {
@@ -759,15 +864,15 @@
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 36.1278,
-      "lng": -77.5761,
-      "observedAt": "2026-12-31T23:55:54.449Z",
-      "ageSeconds": 0.2,
+      "lat": 38.76358,
+      "lng": -76.87048,
+      "observedAt": "2027-01-01T00:26:04.047Z",
+      "ageSeconds": 0.4,
       "telemetry": {
-        "altitudeFeet": 40000,
-        "groundSpeedKnots": 493.4,
-        "headingDegrees": 8.5,
-        "verticalRateFeetPerMinute": -3776,
+        "altitudeFeet": 675,
+        "groundSpeedKnots": 115,
+        "headingDegrees": 0,
+        "verticalRateFeetPerMinute": -640,
         "squawk": "3763"
       },
       "trackPoints": [
@@ -785,44 +890,11 @@
           "lat": 36.1278,
           "lng": -77.5761,
           "observedAt": "2026-12-31T23:55:54.449Z"
-        }
-      ],
-      "source": {
-        "id": "adsb.lol",
-        "url": "https://api.adsb.lol/v2/mil"
-      }
-    },
-    {
-      "id": "aeea66",
-      "hex": "aeea66",
-      "callsign": null,
-      "registration": null,
-      "type": "E6",
-      "description": null,
-      "registeredOwner": null,
-      "registeredOwnerConfidence": "unknown",
-      "country": null,
-      "countryConfidence": "unknown",
-      "countrySource": null,
-      "classification": "unknown",
-      "classificationMethod": "insufficient-evidence",
-      "classificationConfidence": "unknown",
-      "lat": 38.94564,
-      "lng": -120.76563,
-      "observedAt": "2026-12-31T23:55:49.853Z",
-      "ageSeconds": 4.8,
-      "telemetry": {
-        "altitudeFeet": 16125,
-        "groundSpeedKnots": 306,
-        "headingDegrees": 259,
-        "verticalRateFeetPerMinute": -7,
-        "squawk": "2257"
-      },
-      "trackPoints": [
+        },
         {
-          "lat": 38.94564,
-          "lng": -120.76563,
-          "observedAt": "2026-12-31T23:55:49.853Z"
+          "lat": 38.76358,
+          "lng": -76.87048,
+          "observedAt": "2027-01-01T00:26:04.047Z"
         }
       ],
       "source": {
@@ -848,15 +920,15 @@
       "classification": "unknown",
       "classificationMethod": "insufficient-evidence",
       "classificationConfidence": "unknown",
-      "lat": 45.32391,
-      "lng": -75.67215,
-      "observedAt": "2026-12-31T23:55:50.745Z",
-      "ageSeconds": 3.9,
+      "lat": 44.47472,
+      "lng": -76.89756,
+      "observedAt": "2027-01-01T00:26:03.831Z",
+      "ageSeconds": 0.6,
       "telemetry": {
-        "altitudeFeet": null,
-        "groundSpeedKnots": 0,
-        "headingDegrees": null,
-        "verticalRateFeetPerMinute": null,
+        "altitudeFeet": 8325,
+        "groundSpeedKnots": 253.2,
+        "headingDegrees": 232.5,
+        "verticalRateFeetPerMinute": -1280,
         "squawk": "5206"
       },
       "trackPoints": [
@@ -874,6 +946,11 @@
           "lat": 45.32391,
           "lng": -75.67215,
           "observedAt": "2026-12-31T23:55:50.745Z"
+        },
+        {
+          "lat": 44.47472,
+          "lng": -76.89756,
+          "observedAt": "2027-01-01T00:26:03.831Z"
         }
       ],
       "source": {
